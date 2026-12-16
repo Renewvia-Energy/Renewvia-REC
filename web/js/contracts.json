@@ -1089,6 +1089,106 @@
 				"from": "0xf9c289f1c0341fb336224958a885163f5017bc16",
 				"blockNumber": "84875606",
 				"hash": "0x12c7bf2b3522cc82bf8360842c2560d5c150eddd1bc3703cc6634917982cfe92"
+			},
+			{
+				"timeStamp": "1797410204",
+				"action": "mint",
+				"amount": 13,
+				"verification_data": "https://raw.githubusercontent.com/Renewvia-Energy/Renewvia-REC/refs/heads/main/verification_data/ARKHomaBay_2025-04-07T000000%2B0300_2025-12-31T000000%2B0300.csv",
+				"to": "0x8f9DDd701C38FD6f1c67d6a6F24015B168BFa50A",
+				"from": "0xf9c289f1c0341fb336224958a885163f5017bc16",
+				"blockNumber": "99136456",
+				"hash": "0xb58ed3a7f7c9d63c1a2825aec62c6ea7ffbb951b9fae02c0cd2d0d73f8be6758"
+			},
+			{
+				"timeStamp": "1797410305",
+				"action": "mint",
+				"amount": 16,
+				"verification_data": "https://raw.githubusercontent.com/Renewvia-Energy/Renewvia-REC/refs/heads/main/verification_data/ARKHomaBay_2026-01-01T000000%2B0300_2026-09-30T000000%2B0300.csv",
+				"to": "0x8f9DDd701C38FD6f1c67d6a6F24015B168BFa50A",
+				"from": "0xf9c289f1c0341fb336224958a885163f5017bc16",
+				"blockNumber": "99136523",
+				"hash": "0x6a7a6f96f656c154aeb3d2ef3af0eff2b16101e239fbf50b47c6204cb3165885"
+			},
+			{
+				"timeStamp": "1797410368",
+				"action": "mint",
+				"amount": 11,
+				"verification_data": "https://raw.githubusercontent.com/Renewvia-Energy/Renewvia-REC/refs/heads/main/verification_data/ARKMuhuruICE_2025-06-29T000000%2B0300_2025-12-31T000000%2B0300.csv",
+				"to": "0x8f9DDd701C38FD6f1c67d6a6F24015B168BFa50A",
+				"from": "0xf9c289f1c0341fb336224958a885163f5017bc16",
+				"blockNumber": "99136565",
+				"hash": "0xc7053b9f5b04e6fc43e303ea833130222bc4d836c778ed26ca1c4193b3c74830"
+			},
+			{
+				"timeStamp": "1797410419",
+				"action": "mint",
+				"amount": 18,
+				"verification_data": "https://raw.githubusercontent.com/Renewvia-Energy/Renewvia-REC/refs/heads/main/verification_data/ARKMuhuruICE_2026-01-01T000000%2B0300_2026-09-30T000000%2B0300.csv",
+				"to": "0x8f9DDd701C38FD6f1c67d6a6F24015B168BFa50A",
+				"from": "0xf9c289f1c0341fb336224958a885163f5017bc16",
+				"blockNumber": "99136599",
+				"hash": "0xd7c6fe96dab63e898e9bc80f9bcab73806358eb5d587c375b27b08a994878bc2"
+			},
+			{
+				"timeStamp": "1797410473",
+				"action": "mint",
+				"amount": 8,
+				"verification_data": "https://raw.githubusercontent.com/Renewvia-Energy/Renewvia-REC/refs/heads/main/verification_data/ARKSori_2025-07-07T000000%2B0300_2025-12-31T000000%2B0300.csv",
+				"to": "0x8f9DDd701C38FD6f1c67d6a6F24015B168BFa50A",
+				"from": "0xf9c289f1c0341fb336224958a885163f5017bc16",
+				"blockNumber": "99136635",
+				"hash": "0xaa6b3dcad0ebe8d38ed7ab967304bd1997beea33b2e6ac89f2f699abf78fe9c9"
+			},
+			{
+				"timeStamp": "1797410537",
+				"action": "mint",
+				"amount": 14,
+				"verification_data": "https://raw.githubusercontent.com/Renewvia-Energy/Renewvia-REC/refs/heads/main/verification_data/ARKSori_2026-01-01T000000%2B0300_2026-09-30T000000%2B0300.csv",
+				"to": "0x8f9DDd701C38FD6f1c67d6a6F24015B168BFa50A",
+				"from": "0xf9c289f1c0341fb336224958a885163f5017bc16",
+				"blockNumber": "99136678",
+				"hash": "0xfbcbc4d44ad9ce705e8b2ba191545a4f93ddfb0f72fdbed55d4f5ae2a8e18de5"
+			},
+			{
+				"timeStamp": "1797410591",
+				"action": "mint",
+				"amount": 8,
+				"verification_data": "https://raw.githubusercontent.com/Renewvia-Energy/Renewvia-REC/refs/heads/main/verification_data/ARKUhanya_2025-01-01T000000%2B0300_2025-12-31T000000%2B0300.csv",
+				"to": "0x8f9DDd701C38FD6f1c67d6a6F24015B168BFa50A",
+				"from": "0xf9c289f1c0341fb336224958a885163f5017bc16",
+				"blockNumber": "99136714",
+				"hash": "0xa879f77fc176425322e5314d9cf2a7d1ebed477cfa85374c8d7eaa87fe2186e9"
+			},
+			{
+				"timeStamp": "1797410641",
+				"action": "mint",
+				"amount": 7,
+				"verification_data": "https://raw.githubusercontent.com/Renewvia-Energy/Renewvia-REC/refs/heads/main/verification_data/ARKUhanya_2026-01-01T000000%2B0300_2026-09-30T000000%2B0300.csv",
+				"to": "0x8f9DDd701C38FD6f1c67d6a6F24015B168BFa50A",
+				"from": "0xf9c289f1c0341fb336224958a885163f5017bc16",
+				"blockNumber": "99136747",
+				"hash": "0x19212aacfbf336e49932c3d9d1189af93a6034fc42f1e795ea5f9b9c4fd2ba27"
+			},
+			{
+				"timeStamp": "1797410689",
+				"action": "mint",
+				"amount": 10,
+				"verification_data": "https://raw.githubusercontent.com/Renewvia-Energy/Renewvia-REC/refs/heads/main/verification_data/ARKUsenge_2025-03-20T000000%2B0300_2025-12-31T000000%2B0300.csv",
+				"to": "0x8f9DDd701C38FD6f1c67d6a6F24015B168BFa50A",
+				"from": "0xf9c289f1c0341fb336224958a885163f5017bc16",
+				"blockNumber": "99136779",
+				"hash": "0xf22f5b6b3e88521b8bf688f45f24550b507dc563621ce6076a5e29886594ab3a"
+			},
+			{
+				"timeStamp": "1797410734",
+				"action": "mint",
+				"amount": 36,
+				"verification_data": "https://raw.githubusercontent.com/Renewvia-Energy/Renewvia-REC/refs/heads/main/verification_data/ARKUsenge_2026-01-01T000000%2B0300_2026-09-30T000000%2B0300.csv",
+				"to": "0x8f9DDd701C38FD6f1c67d6a6F24015B168BFa50A",
+				"from": "0xf9c289f1c0341fb336224958a885163f5017bc16",
+				"blockNumber": "99136809",
+				"hash": "0xfa13b8e55cf15749d7aeff5119e8e8a9403533625e75ef481285c7b27bac26d9"
 			}
 		]
 	}
